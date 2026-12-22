@@ -73,7 +73,7 @@ class ComposantVentes(ABC):
 class CompositeVentes(ComposantVentes):
     def __init__(self, nom: str):
         self.nom = nom
-        self._enfants = []
+        self._enfants: list[ComposantVentes] = []
 
     def ajouter(self, composant: ComposantVentes) -> None:
         self._enfants.append(composant)
