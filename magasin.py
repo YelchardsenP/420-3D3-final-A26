@@ -65,6 +65,10 @@ class ComposantVentes(ABC):
     def nombre_transactions(self) -> int:
         pass
 
+    @abstractmethod
+    def afficher(self, indent: int = 0) -> None:
+        pass
+
 
 class CompositeVentes(ComposantVentes):
     def __init__(self, nom: str):
