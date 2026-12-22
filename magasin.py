@@ -100,6 +100,10 @@ class CompositeVentes(ComposantVentes):
 
 
 class FeuilleVentes(ComposantVentes):
+    pass
+
+
+class Employe(FeuilleVentes):
     def __init__(self, nom: str):
         self._nom = nom
 
@@ -120,10 +124,6 @@ class FeuilleVentes(ComposantVentes):
     def afficher(self, indent: int = 0) -> None:
         prefix = "  " * indent
         print(f"{prefix}👤 {self._nom} — {self.ventes_totales():.2f} $ ({self.nombre_transactions()} transactions)")
-
-
-class Employe(FeuilleVentes):
-    pass
 
 
 # ============================================================
